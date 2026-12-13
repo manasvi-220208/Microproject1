@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration - EduSmart</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="register.css">
+     
+</head>
+
+<body>
+
+    <header>
+        <h1>EduSmart</h1>
+
+        <nav>
+            <a href="index.html.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="notes.html">Study Notes</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <section class="registration">
+
+        <h2>Student Registration</h2>
+
+        <p>Create your account and start learning with EduSmart.</p>
+
+        <form id="registrationForm">
+
+            <label>Student Name</label>
+            <input type="text" id="studentName"
+                   placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <label>Select Course</label>
+            <select id="course" required>
+                <option value="">Choose your course</option>
+                <option>Btech CS</option>
+                <option>Btech IT</option>
+                <option>Btech AIDS</option>
+                <option>Btech ACT</option>
+                <option>Other</option>
+            </select>
+
+            <label>Class / Year</label>
+            <select id="year" required>
+                <option value="">Select your year</option>
+                <option>First Year</option>
+                <option>Second Year</option>
+                <option>Third Year</option>
+                <option>Fourth Year</option>
+            </select>
+
+            <button type="submit">Register Now</button>
+
+            <p id="message"></p>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>© 2026 EduSmart</p>
+    </footer>
+
+    <script src="register.js"></script>
+
+</body>
+</html>
